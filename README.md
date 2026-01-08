@@ -11,7 +11,7 @@
 
 **MemorIA** converts chaotic ChatGPT export files into clean, navigable Obsidian vaults for systematic analysis of LLM conversations.
 
-Built by a researcher managing 1GB+ of documented AI interactions, MemorIA provides production-tested tools for:
+Built by a researcher managing 20GB+ of documented AI interactions, MemorIA provides production-tested tools for:
 
 - Processing complex JSON/HTML exports
 - Extracting and deduplicating images

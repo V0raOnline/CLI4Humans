@@ -1,0 +1,71 @@
+#=============================================
+
+#M3M0Ri.AI — Configuración general del ecosistema
+
+#=============================================
+
+paths:
+  # 📦 Carpeta base donde se crean los Vaults
+  base_vault: 'path/to/obsidian'
+
+  # 🧾 Carpeta donde guardas los exports de ChatGPT (.zip/.json/.html)
+  exports_dir: 'path/to/Backups'
+
+  # 🧩 Mapa de proyectos: id → nombre legible
+  gizmo_map: 'path/to/memorIA/gizmo_map.json'
+
+  # 🏷️ Mapa de etiquetas iniciales para importación
+  tag_map: 'path/to/memorIA/sample_tag_map.json'
+
+  # 🚀 Archivos auxiliares del etiquetador
+  boost_tags: 'path/to/memorIA/boost_tags.json'
+  blacklist_tags: 'path/to/memorIA/blacklist_tags.json'
+  noise_regex: 'path/to/memorIA/noise_regex.json'
+
+  # 🔮 Banco de imágenes (deduplicado)
+  image_bank: 'path/to/obsidian/IMAGE_BANK'
+
+  # 🗺️ Plantilla base de vaults (copiada al crear)
+  vault_template: 'path/to/memorIA/obsidian_vault_template'
+
+#=============================================
+
+#⚙️  Opciones de procesamiento
+
+#=============================================
+
+options:
+
+#--- Split / import ---
+
+  make_index: true
+  tag_indexes: true
+  by_year: true
+  by_month: true
+  keep_versions: true
+  suffix_on_duplicate: true
+  no_dedupe: true
+
+#--- Vault cleaner ---
+
+  merge: true
+  reverse_blocks: true
+
+#--- Etiquetador ---
+
+  per_note_max: 12
+  min_df: 2
+  max_df_ratio: 0.4
+  min_tf: 2
+  include_bigrams: true
+  require_vowel: true
+  top_k: 300
+
+#--- Generales ---
+
+  verbose: true
+  overwrite: false
+  dry_run: false
+
+
+
